@@ -1,0 +1,19 @@
+/* Hide Sidebar Entry with title "Shorts" */
+ytd-guide-entry-renderer a[title="Shorts"],
+ytd-mini-guide-entry-renderer[aria-label="Shorts"] {
+  display: none !important;
+}
+
+/* Hide the Shorts shelf on Home and Search */
+/* Note: These selectors are based on current YouTube structures */
+ytd-rich-section-renderer:has(
+    ytd-rich-shelf-renderer span#title:contains("Shorts")
+  ),
+ytd-reel-shelf-renderer {
+  display: none !important;
+}
+
+/* Mobile/Responsive View */
+ytm-pivot-bar-item-renderer:has(div.pivot-shorts) {
+  display: none !important;
+}
