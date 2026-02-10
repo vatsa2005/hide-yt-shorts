@@ -79,7 +79,7 @@ Or download as ZIP:
    - Select the folder and click **Select Folder** (or **Open**)
 
 4. **Verify Installation**
-   - You should see "Run script automatically" appear in your extensions list
+   - You should see "Hide YouTube Shorts" appear in your extensions list
    - The extension is now active! 🎊
 
 ### Step 3: Enjoy Distraction-Free YouTube!

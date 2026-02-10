@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
-  "name": "Run script automatically",
-  "description": "Runs a script on www.example.com automatically when user installs the extension",
+  "name": "Hide YouTube Shorts",
+  "description": "Boost your productivity by hiding YouTube Shorts across the platform. Focus on long-form content that matters.",
   "version": "1.0",
   "content_scripts": [
     {
